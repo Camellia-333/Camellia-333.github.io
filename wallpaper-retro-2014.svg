@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1684cc"/>
+      <stop offset=".38" stop-color="#59c1eb"/>
+      <stop offset=".68" stop-color="#b5edf4"/>
+      <stop offset="1" stop-color="#fff0c4"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0" stop-color="#fffde7" stop-opacity=".98"/>
+      <stop offset=".18" stop-color="#fff8c4" stop-opacity=".95"/>
+      <stop offset=".42" stop-color="#ffe59d" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffe7a5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fc5bf"/>
+      <stop offset="1" stop-color="#5a9fba"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9edc79"/>
+      <stop offset=".35" stop-color="#65c17a"/>
+      <stop offset="1" stop-color="#218658"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#81d967"/>
+      <stop offset=".25" stop-color="#4cbd66"/>
+      <stop offset=".68" stop-color="#238d55"/>
+      <stop offset="1" stop-color="#125c42"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0bd"/>
+      <stop offset=".55" stop-color="#efd292"/>
+      <stop offset="1" stop-color="#ca9d69"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2995c"/>
+      <stop offset="1" stop-color="#9f3f2d"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff9de"/>
+      <stop offset="1" stop-color="#dfb98a"/>
+    </linearGradient>
+    <radialGradient id="windowGlow">
+      <stop offset="0" stop-color="#fffbd2"/>
+      <stop offset="1" stop-color="#ffb43f"/>
+    </radialGradient>
+    <linearGradient id="closeSky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b5e8f2" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#fff8dd" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff7dc" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur6" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+    <g id="cloud">
+      <ellipse cx="0" cy="0" rx="128" ry="38" fill="#e7f7fe"/>
+      <circle cx="-68" cy="-28" r="51" fill="#f8fdff"/>
+      <circle cx="-6" cy="-55" r="70" fill="#ffffff"/>
+      <circle cx="60" cy="-35" r="48" fill="#f6fdff"/>
+      <ellipse cx="-8" cy="8" rx="144" ry="30" fill="#d5effb"/>
+      <ellipse cx="5" cy="-6" rx="118" ry="33" fill="#ffffff"/>
+    </g>
+    <g id="flower">
+      <path d="M0 9 Q1 0 0 -15" fill="none" stroke="#236c45" stroke-width="2"/>
+      <circle cx="-4" cy="-16" r="3.2" fill="#fffdf0"/><circle cx="4" cy="-16" r="3.2" fill="#fffdf0"/><circle cx="0" cy="-20" r="3.2" fill="#fffdf0"/>
+      <circle cx="0" cy="-16" r="2.3" fill="#ffd344"/>
+    </g>
+    <g id="flowerPink">
+      <path d="M0 8 Q0 0 2 -13" fill="none" stroke="#27663f" stroke-width="2"/>
+      <circle cx="-5" cy="-14" r="4" fill="#ffc7d2"/><circle cx="4" cy="-14" r="4" fill="#ffd5dc"/><circle cx="0" cy="-19" r="4" fill="#ffe6eb"/>
+      <circle cx="0" cy="-14" r="2.3" fill="#f8a139"/>
+    </g>
+  </defs>
+
+  <!-- 明亮、带一点旧日滤镜的夏日天空 -->
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1240" cy="165" r="360" fill="url(#sunGlow)"/>
+  <circle cx="1240" cy="165" r="71" fill="#fff9d7" opacity=".96"/>
+  <path d="M0 560 Q400 520 760 575 T1600 540 L1600 720 L0 720Z" fill="#e7fbef" opacity=".25"/>
+
+  <!-- 蓬松的积云和一道斜斜的光 -->
+  <g opacity=".9">
+    <use href="#cloud" transform="translate(230 170) scale(.86)" opacity=".82"/>
+    <use href="#cloud" transform="translate(600 235) scale(.58)" opacity=".74"/>
+    <use href="#cloud" transform="translate(900 130) scale(.63)" opacity=".83"/>
+    <use href="#cloud" transform="translate(1470 295) scale(.92)"/>
+    <use href="#cloud" transform="translate(50 390) scale(.48)" opacity=".7"/>
+  </g>
+  <path d="M1240 205 L420 620 L635 625 L1315 215Z" fill="url(#closeSky)" opacity=".24"/>
+
+  <!-- 远处的山与飞鸟 -->
+  <path d="M0 640 L0 610 Q130 490 310 585 Q515 460 740 610 Q860 535 1005 605 Q1195 475 1390 595 Q1510 545 1600 590 L1600 720 L0 720Z" fill="url(#farHill)" opacity=".66"/>
+  <path d="M0 690 Q270 590 500 655 Q680 560 870 665 Q1090 560 1300 640 Q1480 580 1600 640 L1600 760 L0 760Z" fill="#53aa8a" opacity=".74"/>
+  <g fill="none" stroke="#315c72" stroke-width="3" stroke-linecap="round" opacity=".62">
+    <path d="M425 286 q13 -13 24 0 q10 -11 22 0"/><path d="M480 313 q9 -9 17 0 q8 -8 16 0"/><path d="M366 338 q8 -8 15 0 q7 -7 14 0"/>
+  </g>
+
+  <!-- 绿色山坡 -->
+  <path d="M0 694 Q260 607 540 684 Q785 603 1020 683 Q1290 605 1600 712 L1600 1000 L0 1000Z" fill="url(#hill)"/>
+  <path d="M0 741 Q300 665 635 751 Q970 650 1310 742 T1600 735 L1600 860 Q1120 796 730 840 Q320 880 0 816Z" fill="#58bf67" opacity=".86"/>
+
+  <!-- 远处房屋与暖灯 -->
+  <g transform="translate(1095 518)">
+    <ellipse cx="156" cy="170" rx="190" ry="27" fill="#175b46" opacity=".25"/>
+    <rect x="155" y="-58" width="29" height="72" fill="#bd6a4b"/>
+    <rect x="150" y="-64" width="39" height="10" fill="#6d3b32"/>
+    <path d="M118 -32 q22 -25 50 -15 q-12 22 -37 30 q-18 8 -40 4 q10 -13 27 -19Z" fill="#e3eff0" opacity=".55" filter="url(#blur2)"/>
+    <rect x="23" y="54" width="193" height="111" fill="url(#wall)"/>
+    <rect x="16" y="158" width="207" height="15" fill="#9f886a"/>
+    <path d="M-19 58 L127 -47 L265 58 L245 66 L127 -19 L0 65Z" fill="url(#roof)"/>
+    <path d="M-13 58 L127 -12 L259 58 L242 62 L127 3 L5 63Z" fill="#d67c4e"/>
+    <path d="M127 -47 L127 -21" stroke="#723b30" stroke-width="8"/>
+    <rect x="52" y="86" width="47" height="43" fill="#ffe98a" stroke="#805243" stroke-width="5"/>
+    <rect x="75" y="87" width="4" height="42" fill="#805243"/>
+    <rect x="53" y="107" width="46" height="4" fill="#805243"/>
+    <rect x="150" y="84" width="49" height="45" fill="url(#windowGlow)" stroke="#805243" stroke-width="5"/>
+    <rect x="174" y="85" width="4" height="44" fill="#805243"/>
+    <rect x="151" y="106" width="47" height="4" fill="#805243"/>
+    <circle cx="130" cy="116" r="70" fill="#ffe6a2" opacity=".17" filter="url(#glow)"/>
+    <rect x="116" y="113" width="38" height="55" fill="#3f786f" stroke="#694b38" stroke-width="4"/>
+    <circle cx="144" cy="140" r="2.6" fill="#ffe4a0"/>
+    <path d="M18 167 Q121 152 224 167 L228 175 Q121 161 14 175Z" fill="#829e65"/>
+  </g>
+
+  <!-- 穿过草地的归路 -->
+  <path d="M784 1000 Q958 888 866 824 Q810 783 934 725 Q1000 695 1098 665 L1154 683 Q1055 731 1024 781 Q1010 827 1054 887 Q1112 938 1194 1000Z" fill="url(#road)"/>
+  <path d="M856 1000 Q1000 900 942 840 Q895 790 1003 736 Q1068 706 1114 678 L1129 683 Q1070 711 1008 741 Q919 792 960 844 Q1017 909 1100 1000Z" fill="#fff1b8" opacity=".46"/>
+
+  <!-- 木栅栏 -->
+  <g stroke="#7d583d" stroke-width="8" stroke-linecap="round">
+    <path d="M1210 713 L1600 760" fill="none"/><path d="M1210 751 L1600 797" fill="none"/>
+  </g>
+  <g fill="#d6a56c" stroke="#6e4b35" stroke-width="3">
+    <path d="M1230 680 l20 5 l-3 102 l-18 -2Z"/><path d="M1280 690 l20 3 l-4 100 l-18 -2Z"/><path d="M1334 699 l20 4 l-4 100 l-18 -3Z"/><path d="M1389 708 l20 3 l-5 100 l-18 -3Z"/><path d="M1448 717 l20 4 l-4 100 l-18 -4Z"/><path d="M1509 724 l20 4 l-4 100 l-18 -3Z"/><path d="M1571 734 l20 3 l-4 94 l-18 -3Z"/>
+  </g>
+
+  <!-- 旧电线杆 -->
+  <g fill="#584636" opacity=".86">
+    <path d="M1340 748 L1348 748 L1346 518 L1337 518Z"/><path d="M1310 541 L1370 531 L1372 537 L1311 547Z"/><path d="M1315 566 L1365 558 L1366 563 L1317 571Z"/>
+    <path d="M1520 777 L1528 777 L1524 564 L1515 564Z"/><path d="M1497 583 L1554 577 L1555 582 L1498 588Z"/><path d="M1500 604 L1547 599 L1548 604 L1501 608Z"/>
+  </g>
+  <g fill="none" stroke="#3f5f6f" stroke-width="1.5" opacity=".55">
+    <path d="M1310 542 Q1420 568 1500 584"/><path d="M1370 532 Q1445 560 1554 578"/><path d="M1335 522 Q1430 548 1500 585"/><path d="M1517 566 Q1575 576 1600 585"/>
+  </g>
+
+  <!-- 2014 年时，她也许会把这只要回家的小兔子放进壁纸里 -->
+  <g transform="translate(778 773)" fill="#fff8df" stroke="#5b665a" stroke-width="2">
+    <ellipse cx="0" cy="17" rx="20" ry="23"/>
+    <circle cx="0" cy="-8" r="15"/>
+    <path d="M-10 -17 Q-17 -63 -6 -64 Q2 -47 -2 -18Z"/>
+    <path d="M2 -18 Q0 -64 10 -62 Q19 -45 10 -15Z"/>
+    <circle cx="-6" cy="-9" r="2.2" fill="#463c32" stroke="none"/><circle cx="6" cy="-9" r="2.2" fill="#463c32" stroke="none"/>
+    <path d="M-4 0 Q0 3 4 0" fill="none" stroke="#9f5b58" stroke-width="1.5"/>
+    <path d="M-15 11 Q0 5 15 11" fill="none" stroke="#d64e43" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-20 23 q-16 -9 -22 -1" fill="none" stroke="#fff5d6" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="-16" cy="39" rx="11" ry="5" fill="#fff8df"/><ellipse cx="11" cy="40" rx="11" ry="5" fill="#fff8df"/>
+  </g>
+
+  <!-- 前景草叶和花朵 -->
+  <path d="M0 870 Q280 795 580 850 Q820 785 1090 852 Q1330 812 1600 886 L1600 1000 L0 1000Z" fill="url(#grass)"/>
+  <g opacity=".55" fill="none" stroke="#a4e57c" stroke-width="3" stroke-linecap="round">
+    <path d="M43 939 q14 -30 29 -35 M62 937 q-1 -26 -12 -41 M82 940 q18 -18 29 -18 M290 885 q8 -22 20 -26 M320 890 q9 -16 20 -19 M1180 911 q13 -27 24 -32 M1214 915 q7 -21 17 -27 M1430 948 q9 -22 20 -28 M1466 950 q15 -20 29 -25 M1510 946 q4 -19 13 -25"/>
+  </g>
+  <g>
+    <use href="#flower" transform="translate(120 917) scale(2.4)"/><use href="#flower" transform="translate(220 900) scale(1.5)"/><use href="#flower" transform="translate(365 889) scale(1.35)"/>
+    <use href="#flowerPink" transform="translate(530 857) scale(2)"/><use href="#flowerPink" transform="translate(640 876) scale(1.4)"/><use href="#flower" transform="translate(704 879) scale(1.8)"/>
+    <use href="#flower" transform="translate(1250 903) scale(2)"/><use href="#flowerPink" transform="translate(1362 915) scale(2.2)"/><use href="#flower" transform="translate(1485 925) scale(1.5)"/><use href="#flowerPink" transform="translate(1560 943) scale(2.4)"/>
+    <use href="#flower" transform="translate(610 945) scale(2.8)"/><use href="#flowerPink" transform="translate(940 924) scale(2.4)"/><use href="#flower" transform="translate(1120 956) scale(2.1)"/>
+  </g>
+
+  <!-- 老照片式的四角暗角，让画面有一点时间感 -->
+  <rect width="1600" height="1000" fill="none" stroke="#173b4c" stroke-width="90" opacity=".12"/>
+  <rect width="1600" height="1000" fill="#ffcf84" opacity=".05"/>
+</svg>
